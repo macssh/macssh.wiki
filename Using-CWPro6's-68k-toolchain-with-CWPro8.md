@@ -8,3 +8,6 @@ All paths are relative to the `Metrowerks CodeWarrior X.0:Metrowerks CodeWarrior
 * In the `CodeWarrior Plugins:Linkers` directory, copy `MacOS 68K Linker`
 * In the `CodeWarrior Plugins:Preference Panels` directory, copy `68K CodeGen`, `68K Disassembler`, `68K Global Optimizer`, `68K Linker`, `68K Project`, `CFM68K`
 * Make a copy of the Pro 6 `MSL` directory, rename it to `MSL-CWPro6`, and move it to the Pro 8 directory.
+* In the `MacOS Support:Libraries` directory, copy `MacOS 68K`
+* In the `MacOS Support:Libraries:Runtime` directory, copy `Runtime 68K`
+* In the `MacOS Support` directory, copy `OpenTransport`
